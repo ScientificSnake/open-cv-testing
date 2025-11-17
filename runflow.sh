@@ -10,7 +10,15 @@ log() {
 }
 
 
+# Give it a second to spin up if needed
+sleep 1
+
+
 log "Activating virtual environment..."
 python3 -m venv myenv
 
 source myenv/bin/activate
+
+
+log "Running main.py"
+python3 main.py
